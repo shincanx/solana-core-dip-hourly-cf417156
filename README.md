@@ -1,8 +1,9 @@
 # Core Basket, Cash Filter, Dip Satellite
 
-![make.fun](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-51dd9972.svg)
-![rank](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-51dd9972/shincanx/solana-core-dip-hourly-cf417156/rank.svg)
-![reward](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-51dd9972/shincanx/solana-core-dip-hourly-cf417156/reward.svg)
+[![make.fun · u-kestrel-forge-free-solana-hourly-51dd9972](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-51dd9972.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-51dd9972?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-free-solana-hourly-51dd9972)
+[![rank](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-51dd9972/shincanx/solana-core-dip-hourly-cf417156/rank.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-51dd9972/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-free-solana-hourly-51dd9972)
+[![reward](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-51dd9972/shincanx/solana-core-dip-hourly-cf417156/reward.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-51dd9972?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-free-solana-hourly-51dd9972)
+
 
 Entry for the [make.fun](https://make.fun/c/u-kestrel-forge-free-solana-hourly-51dd9972)
 bounty "Free Solana Hourly Bars Sprint: 72h Net PnL (10 Paid Places)"
